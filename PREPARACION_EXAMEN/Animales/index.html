@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="formulario" >
+        <label for="nombre">Nombre del solicitante</label>
+        <input id="nombre" type="text" name="nombre" required minlength="4" maxlength="40">
+        <br>
+
+        <label for="main">Email del solicitante</label>
+        <input id="main" name="main" type="email" required>
+        <br>
+
+        <label for="cp">Código postal</label>
+        <input id="cp" name="cp" type="text" required pattern="[0-9]{5}">
+        <br>
+
+        <label for="edad">Edad del solicitante</label>
+        <input id="edad" name="edad" type="number" required min="18" max="99">
+        <br>
+
+        <label for="mascotafav">Mascota preferida</label>
+        <select id="mascotafav" name="mascotafav"  required >
+                <option value="">Selecciona una mascota...</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="conejo">Conejo</option>
+        </select>
+        <br>
+
+        <fieldset>
+            <legend>Condiciones del hogar</legend>
+            <label class="opcion">
+                <input type="checkbox" name="condiciones" value="Vivienda con terraza o jardín" />
+                Vivienda con terraza o jardín
+            </label>
+
+            <label class="opcion">
+                <input type="checkbox" name="condiciones" value="He tenido mascotas antes" />
+                He tenido mascotas antes
+            </label>
+
+            <label class="opcion">
+                <input type="checkbox" name="condiciones" value="Convivo con niños pequeños" />
+                Convivo con niños pequeños
+            </label>
+
+            <label class="opcion">
+                <input type="checkbox" name="condiciones" value="Teletrabajo / tiempo en casa" />
+                Teletrabajo / tiempo en casa
+            </label>
+        </fieldset>
+        <br>
+
+
+        <br><br>
+        <button type="submit">Enviar formulario</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
